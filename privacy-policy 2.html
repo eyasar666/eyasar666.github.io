@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cesur Mavi Balık Gizlilik</title>
+<style>
+:root{--bg:#f6f9fc;--fg:#10263d;--mut:#4d6580;--card:#ffffff;--line:#d3dfeb;--acc:#0a6fb8;--accfg:#ffffff;--ph:#fff3c4;--phfg:#5a4300}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a2b;--fg:#e6eef7;--mut:#9db3c9;--card:#12263c;--line:#25405c;--acc:#5db6f5;--accfg:#06192a;--ph:#4a3b0a;--phfg:#ffe9a0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1a2b;--fg:#e6eef7;--mut:#9db3c9;--card:#12263c;--line:#25405c;--acc:#5db6f5;--accfg:#06192a;--ph:#4a3b0a;--phfg:#ffe9a0;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{font-size:1.6rem;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:1.1rem;margin:0 0 4px}
+.tabs{display:flex;gap:6px}
+.tabs button{font:inherit;font-size:.9rem;padding:6px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+.tabs button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+section.doc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:16px}
+p,ul{margin:0}ul{padding-left:1.2em}li+li{margin-top:4px}
+.meta{color:var(--mut);font-size:.9rem}
+.ph{background:var(--ph);color:var(--phfg);padding:0 6px;border-radius:4px;font-weight:600}
+</style>
+
+<main>
+<header>
+<h1 id="ttl">Cesur Mavi Balık Gizlilik Politikası</h1>
+<div class="tabs" role="group" aria-label="Language"><button id="b-tr" aria-pressed="true">Türkçe</button><button id="b-en" aria-pressed="false">English</button></div>
+</header>
+
+<section class="doc" id="tr">
+<p class="meta">Son güncelleme: 23 Aralık 2026</p>
+<div><h2>Özet</h2><p>Cesur Mavi Balık oynamak için hesap gerekmez ve biz ad, e-posta gibi kişisel bilgiler toplamayız. Oyun ilerlemeniz kendi cihazınızda saklanır. Oyunda bir dünya sıralaması vardır: Sonsuz modda bir oyun bittiğinde ve internet bağlantınız varsa, oyunun kendi oluşturduğu takma adınız ve süreniz sıralama sunucumuza gönderilir. Oyunda, izlemeyi siz seçtiğinizde gösterilen ödüllü reklamlar vardır. Oyunu geliştirmek için oyun, kimlik içermeyen günlük toplam sayılar gönderir.</p></div>
+<div><h2>Cihazınızda saklanan veriler</h2><ul><li>Oyun ilerlemesi: açılan bölümler, altın, inciler, açılan balıklar ve eşyalar, görevler, günlük ödüller ve başarımlar.</li><li>Ayarlar: ses, müzik, dil, zorluk seviyesi ve titreşim.</li><li>Rekorlarım: kendi cihazınızdaki en iyi skorlar ve süreler.</li></ul><p>Bu bilgiler cihazın yerel depolamasında kalır. Uygulamayı silerseniz bu bilgiler de silinir.</p></div>
+<div><h2>Dünya sıralaması ve haftalık yarış</h2><p>Sonsuz modda bir oyun bittiğinde, internet bağlantısı varsa oyun sıralama sunucusuna şu bilgileri gönderir:</p><ul><li>Takma ad: Oyunun hazır kelime listesinden kendisi oluşturduğu bir ad ve sayı (ör. "Cesur Yunus 42"). Oyuncu serbest yazı yazamaz, bu yüzden takma adda gerçek ad bulunamaz.</li><li>Rastgele bir 4 karakterlik kod: Aynı takma adı taşıyan oyuncuları ayırmak için cihazda rastgele üretilir. Cihaz kimliği, telefon numarası veya hesap bilgisi değildir.</li><li>Sonsuz moddaki süre ve kayıt zamanı.</li><li>Oyunda seçtiğiniz unvan ve çerçeve.</li></ul><p>Bu bilgiler dünya sıralamasında ve haftalık yarışta diğer oyunculara gösterilir ve haftalık yarış ödüllerini hesaplamak için kullanılır. Kimliğinize bağlanmaz, reklam veya başka amaçla kullanılmaz ve satılmaz. Sıralama verileri Google'ın Firebase Realtime Database hizmetinde (Avrupa sunucuları) tutulur. Bu hizmeti sağlayan Google, güvenlik ve hizmetin çalışması için bağlantı bilgisi (ör. IP adresi) işleyebilir: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. İnternet bağlantısı yoksa hiçbir şey gönderilmez. Sıralamadaki kaydınızın silinmesini isterseniz takma adınızla birlikte aşağıdaki adrese yazabilirsiniz.</p></div>
+<div><h2>İsimsiz kullanım sayıları</h2><p>Oyunu iyileştirmek için oyun, internet bağlantısı varsa sıralama sunucumuza yalnızca günlük toplam sayılar gönderir. Örneğin: o gün kaç cihazın oyunu açtığı, yeni oyuncuların sonraki günlerde geri gelip gelmediği, hangi modların ne kadar oynandığı, toplam oynama süresi, öğreticinin hangi adımına kadar gelindiği, hangi düğmeden kaç ödüllü reklam izlendiği ve oyunun kaç saniyede açıldığı. Bu sayılar her cihazdan gelen değerlerin toplanmasıyla tutulur; cihaz kimliği, reklam kimliği, takma ad veya başka bir kimlik gönderilmez, bu yüzden hiçbir sayı bir kişiye ya da cihaza bağlanamaz. Oyunu ilk açtığınız gün yalnızca kendi cihazınızda saklanır ve geri dönüş sayısını hesaplamak için kullanılır. Bu sayılar reklam için kullanılmaz, satılmaz ve paylaşılmaz.</p></div><div><h2>Toplamadığımız veriler</h2><p>Biz ad, e-posta, konum, telefon numarası, rehber, fotoğraf, mikrofon veya kamera bilgisi toplamıyoruz. Yukarıdaki isimsiz toplam sayılar dışında bir analiz aracı kullanmıyoruz. Oyun, reklamlar, sıralama ve bu sayılar dışında internet bağlantısı kullanmaz.</p></div>
+<div><h2>Reklamlar</h2><p>Oyunda Google AdMob ile ödüllü reklamlar gösterilir. Reklamı yalnızca siz isterseniz izlersiniz (ör. ek ödül için) ve reklam izlemeden de oynayabilirsiniz. Oyun her yaştan oyuncu için tasarlandığından reklamlar çocuklara yönelik işleme ayarıyla ve genel izleyici içerik düzeyinde istenir; kişiselleştirilmiş reklam gösterilmez. Reklam hizmeti, reklamı göstermek ve kötüye kullanımı önlemek için cihaz bilgisi (ör. IP adresi, cihaz türü) işleyebilir. Bu verileri Google işler: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p></div>
+<div><h2>Çocuklar</h2><p>Oyun her yaştan oyuncu için tasarlanmıştır. Biz çocuklardan kişisel bilgi toplamayız. Sıralamadaki takma adlar hazır kelimelerden oluşur, bu yüzden gerçek ad içeremez. Reklamlar çocuklara yönelik ayarlarla istenir ve yalnızca oyuncu kendisi isterse gösterilir.</p></div>
+<div><h2>Paylaşım</h2><p>Paylaş düğmesi, sizin seçtiğiniz bir uygulamaya metin gönderir. Bu metinde oyunun adı, süreniz, skorunuz ve bir meydan okuma kodu bulunur. Paylaşım tamamen sizin kararınızdır.</p></div>
+<div><h2>Politika değişiklikleri</h2><p>Bu politika değişirse yeni hali bu sayfada yayımlanır ve yukarıdaki tarih güncellenir.</p></div>
+<div><h2>İletişim</h2><p>Sorularınız ve silme istekleriniz için: E. Yaşar · cesurmavibalik@gmail.com</p></div>
+</section>
+
+<section class="doc" id="en" hidden>
+<p class="meta">Last updated: December 23, 2026</p>
+<div><h2>Summary</h2><p>You do not need an account to play Brave Blue Fish, and we do not collect personal information such as your name or email. Your progress stays on your device. The game has a world ranking: when an Endless mode run ends and you are online, a nickname made by the game and your time are sent to our ranking server. The game has rewarded ads that are shown only when you choose to watch them. To improve the game, it sends daily total counts that contain no identifiers.</p></div>
+<div><h2>Data stored on your device</h2><ul><li>Game progress: unlocked levels, gold, pearls, unlocked fish and items, quests, daily rewards and achievements.</li><li>Settings: sound, music, language, difficulty and vibration.</li><li>My Records: your best scores and times on this device.</li></ul><p>This information stays in the device's local storage. If you uninstall the app, it is deleted.</p></div>
+<div><h2>World ranking and weekly race</h2><p>When an Endless mode run ends and you are online, the game sends the following to the ranking server:</p><ul><li>Nickname: a name and number the game builds from a fixed word list (e.g. "Brave Dolphin 42"). Players cannot type free text, so a nickname cannot contain a real name.</li><li>A random 4-character code: made randomly on the device to tell apart players with the same nickname. It is not a device ID, phone number or account.</li><li>Your Endless mode time and when it was recorded.</li><li>The title and frame you picked in the game.</li></ul><p>This information is shown to other players in the world ranking and the weekly race, and is used to work out weekly race prizes. It is not linked to your identity, is not used for ads or any other purpose, and is not sold. Ranking data is stored in Google's Firebase Realtime Database (European servers). Google, which provides this service, may process connection data (such as IP address) for security and to run the service: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. If you are offline, nothing is sent. To have your ranking entry deleted, write to the address below with your nickname.</p></div>
+<div><h2>Anonymous usage counts</h2><p>To improve the game, when you are online it sends only daily total counts to our ranking server. For example: how many devices opened the game that day, whether new players came back on later days, how much each mode is played, total play time, how far players get in the tutorial, how many rewarded ads were watched from which button, and how many seconds the game takes to open. These numbers are kept as totals added up from all devices; no device ID, advertising ID, nickname or other identifier is sent, so no number can be linked to a person or a device. The day you first opened the game is stored only on your own device and is used to count returning players. These counts are not used for ads, are not sold and are not shared.</p></div><div><h2>Data we do not collect</h2><p>We do not collect your name, email, location, phone number, contacts, photos, microphone or camera data. Apart from the anonymous totals above, we use no analytics tool. Apart from ads, the ranking and these counts, the game does not use an internet connection.</p></div>
+<div><h2>Ads</h2><p>The game shows rewarded ads through Google AdMob. You watch an ad only if you choose to (for example, for an extra reward), and you can play without watching ads. Because the game is made for players of all ages, ads are requested with child-directed treatment and a general-audience content rating; personalized ads are not shown. The ad service may process device information (such as IP address and device type) to serve ads and prevent abuse. Google processes this data: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p></div>
+<div><h2>Children</h2><p>The game is designed for players of all ages. We do not collect personal information from children. Ranking nicknames are made from fixed words, so they cannot contain a real name. Ads are requested with child-directed settings and are shown only when the player chooses to watch one.</p></div>
+<div><h2>Sharing</h2><p>The share button sends text to an app you choose. The text contains the game's name, your time, your score and a challenge code. Sharing is always your decision.</p></div>
+<div><h2>Changes to this policy</h2><p>If this policy changes, the new version will be posted on this page and the date above will be updated.</p></div>
+<div><h2>Contact</h2><p>Questions and deletion requests: E. Yaşar · cesurmavibalik@gmail.com</p></div>
+</section>
+</main>
+
+<script>
+(function(){
+var L={tr:{t:'Cesur Mavi Balık Gizlilik Politikası'},en:{t:'Brave Blue Fish Privacy Policy'}};
+function show(l){document.getElementById('tr').hidden=l!=='tr';document.getElementById('en').hidden=l!=='en';
+document.getElementById('b-tr').setAttribute('aria-pressed',String(l==='tr'));document.getElementById('b-en').setAttribute('aria-pressed',String(l==='en'));
+document.getElementById('ttl').textContent=L[l].t;document.documentElement.lang=l;
+try{if(location.hash.slice(1)!==l)history.replaceState(null,'','#'+l)}catch(e){}}
+document.getElementById('b-tr').onclick=function(){show('tr')};
+document.getElementById('b-en').onclick=function(){show('en')};
+var h=(location.hash||'').slice(1);show(h==='en'?'en':'tr');
+addEventListener('hashchange',function(){var x=(location.hash||'').slice(1);if(x==='tr'||x==='en')show(x)});
+})();
+</script>
+
+</html>
